@@ -15,15 +15,15 @@ description: 'My latest and most valuable reading.'
 ## Latest Books
 
 - _The Book of Secrets_ by Osho (Nov 14, 2026)
+- [_Also Sprach Zarathustra_](https://amazon.com/dp/B07D3VQH94) by Friedrich Nietzsche (Nov 13, 2026)
 - _The Beginning of Infinity - Explanations That Transform the World_ by David Deutsch (Oct 23, 2026)
 - _Essays - Deutsche Ausgabe_ by Michel de Montaigne (Oct 20, 2026)
+- [_Essays - Deutsche Ausgabe_](https://amazon.com/dp/B00I2M81XG) by Michel de Montaigne (Oct 20, 2026)
 - [_Siddhartha_](https://amazon.com/dp/B06XDDL7LT) by Hermann Hesse (Aug 26, 2026)
+- [_Ex-Pfizer-Toxikologe — „Es War Ein Menschenversuch“_](https://www.youtube.com/watch?v=82WknZ4EySU) by Ben Berndt (Jun 24, 2026)
 - [_Krieg Und Frieden_](https://amazon.com/dp/B00J21XK5U) by Leo Tolstoi (Apr 01, 2026)
+- [_Introduction to Hacking_](https://youtu.be/yGIHjTmTFfA) by Eli the Computer Guy (Nov 09, 2025)
 - [_Tao Te King_](https://amazon.com/dp/B01GGOH2XG) by Laozi (Nov 02, 2025)
-- [_The Wealth of Nations_](https://amazon.com/dp/B08NPXBLYQ) by Adam Smith (Oct 12, 2025)
-- [_1984 (Nineteen Eighty-Four)_](https://amazon.com/dp/B08SLS7BZ9) by George Orwell (Apr 09, 2025)
-- _Volkswirtschaftslehre - Eine praxisorientierte Einführung_ by Andreas Forner (Mar 23, 2025)
-- [_Komm, Ich Erzähl Dir Eine Geschichte_](https://amazon.com/dp/B005NZHBUE) by Jorge Bucay (Feb 03, 2025)
 
 ## Favorite Articles
 
