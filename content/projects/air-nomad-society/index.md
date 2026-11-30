@@ -1,5 +1,5 @@
 ---
-date: '2024-05-20'
+date: '2024-04-04'
 draft: false
 title: 'Air Nomad Society'
 url: 'air-nomad-society'

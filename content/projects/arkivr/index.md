@@ -1,5 +1,6 @@
 ---
-date: '2024-11-25T16:28:47+01:00'
+date: '2024-11-05'
+endDate: '2025-10-28'
 draft: false
 title: 'Arkivr'
 url: 'projects/arkivr'

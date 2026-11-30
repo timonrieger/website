@@ -1,5 +1,6 @@
 ---
-date: '2024-10-12T16:42:00+01:00'
+date: '2024-11-05'
+endDate: '2025-01-18'
 draft: false
 title: 'Filmhub'
 url: 'projects/filmhub'

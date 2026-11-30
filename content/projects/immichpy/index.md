@@ -1,5 +1,5 @@
 ---
-date: '2026-01-31'
+date: '2026-01-05'
 draft: false
 title: 'Immichpy'
 url: 'projects/immichpy'

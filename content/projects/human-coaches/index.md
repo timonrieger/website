@@ -1,5 +1,6 @@
 ---
-date: '2022-01-01T16:42:36+01:00'
+date: '2022-01-01'
+endDate: '2024-12-31'
 draft: false
 title: 'Human Coaches'
 url: 'projects/human-coaches'

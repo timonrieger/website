@@ -1,5 +1,6 @@
 ---
-date: '2024-06-03T16:36:59+01:00'
+date: '2024-06-03'
+endDate: '2026-03-31'
 draft: false
 title: 'Crypticorn'
 url: 'projects/crypticorn'

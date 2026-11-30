@@ -1,5 +1,6 @@
 ---
-date: '2025-01-25T16:35:02+01:00'
+date: '2024-04-12'
+endDate: '2025-01-19'
 draft: false
 title: 'Blog Boiler Templates'
 url: 'projects/blog-boiler-templates'
