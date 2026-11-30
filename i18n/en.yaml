@@ -2,3 +2,5 @@
   translation: "Backlinks"
 - id: series_notice
   translation: "appears in"
+- id: today
+  translation: "today"
