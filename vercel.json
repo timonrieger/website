@@ -3,7 +3,7 @@
   "build": {
     "env": {
       "HUGO_VERSION": "0.169.0",
-      "GO_VERSION": "1.27.3"
+      "GO_VERSION": "1.27.4"
     }
   },
   "buildCommand": "export PATH=\"$HOME/.local/go/bin:$PATH\" && hugo --gc --minify",
