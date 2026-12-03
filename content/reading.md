@@ -40,5 +40,3 @@ description: 'My latest and most valuable reading.'
 - [_Orang-Utan-Post_](https://readwise.io/reader/document_raw_content/523566413) by Borneo Orangutan Survival (Nov 23, 2026)
 - [_Bergauf_](https://www.alpenverein.at/portal_wAssets/docs/service/bergauf/pdf_downloads/Bergauf_2026/Bergauf_4.26.pdf) by  (Nov 20, 2026)
 - [_Ram-Altman_](https://github.com/iainkay/ram-altman?ref=selfh.st) by <https://github.com/iainkay/> (Nov 20, 2026)
-- [_Ah Sh*t, Here We Go Again (Bitcoin)_](https://hkcm.com/insights/ah-sht-here-we-go-again-bitcoin) by hkcm.com (Nov 19, 2026)
-- [_Zehn verrückte Zahlen zu GTA VI: So hat sich die (Finanz-) Welt seit GTA V verändert_](https://hkcm.com/insights/zehn-verruckte-zahlen-zu-gta-vi-so-hat-sich-die-finanz-welt-seit-gta-v-verandert) by Autor, , Simeon Koch (Nov 19, 2026)
