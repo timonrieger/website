@@ -11,15 +11,15 @@ At the end of the [Submarine project](/blog/submarine-smashed) I mentioned that 
 <!--more-->
 
 <figure>
-<iframe src="https://www.komoot.com/tour/3067766957/embed?share_token=aq484Q6WvD69cM1sWioYocZFytpqlks2OEb125LIed4ICImQgV&amp;hl=de&amp;layout=map" width="100%" height="540" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
-<figcaption><p>The four stages at a glance — the complete tour <a href="https://www.komoot.com/de-de/tour/3067766957?share_token=aq484Q6WvD69cM1sWioYocZFytpqlks2OEb125LIed4ICImQgV&ref=profile&t_s=referral&t_cid=route_share&t_ref_username=4857873467265">can be found on Komoot</a>.</p></figcaption>
+<iframe src="https://www.komoot.com/tour/3413813856/embed?share_token=akPuBBXnqSOdKje2ic71S2bvwzsyrPflcajH2IoAmWViNhjdkp&amp;hl=de&amp;layout=map" width="100%" height="540" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
+<figcaption><p>The four stages at a glance — the complete tour <a href="https://www.komoot.com/de-de/tour/3413813856?share_token=akPuBBXnqSOdKje2ic71S2bvwzsyrPflcajH2IoAmWViNhjdkp&ref=profile&t_s=referral&t_cid=route_share&t_ref_username=4857873467265">can be found on Komoot</a>.</p></figcaption>
 </figure>
 
 ## Why the Pyrenees
 
 After Submarine wrapped up a month ahead of schedule, the plan was to take a season break in August before the next block. But a break without moving didn't sound right. I honestly can't reconstruct where the idea came from exactly: somewhere between following Arda Saatci's Cyborg Season in May, wanting to go to Spain anyway and the general itch to combine running with mountains. At some point I found [La Senda](https://www.lasenda.net/), a blog covering the Pyrenees and its routes in depth, and read my way through it. I settled on the GR11, the long-distance trail crossing the Spanish Pyrenees from coast to coast.
 
-Running the whole thing takes weeks, so I picked a section: joining the GR11 at Candanchú and following it to the Bujaruelo valley, with Canfranc Estación as the lead-in and a finale over Pico Taillón down to Torla-Ordesa. Four stages, each ending somewhere with a bed and food.
+[Running the whole thing takes weeks](https://www.komoot.com/de-de/tour/3067520708?share_token=aoPeoBSC2mT4DXAsu6gTrksWUwMAhEw9EmAGllU5EI1gGyirJB&ref=wtd&t_s=referral&t_cid=route_share&t_ref_username=4857873467265), so I picked a section: joining the GR11 at Candanchú and following it to the Bujaruelo valley, with Canfranc Estación as the lead-in and a finale over Pico Taillón down to Torla-Ordesa. Four stages, each ending somewhere with a bed and food.
 
 ## The (non-)plan
 
@@ -27,9 +27,9 @@ Compared to Submarine's discipline, the planning here was refreshingly loose. I 
 
 The gear had to fit into a very old 15-litre Deuter Race X bike backpack: one running outfit (washed daily in a river or sink), a second pair of socks, trail shoes on my feet, a quick-drying towel, headlamp, sunscreen, rain jacket, fleece, foot tape, a buff, earplugs for the refugios, a filter bottle, collapsible plastic water containers and some cash. No trail vest, no camping gear.
 
-The one gear drama happened before the trail even started. The plan was to buy trekking poles at the Decathlon in Zaragoza the day before and return them after the trip. Except I arrived on August 15th, a Catholic holiday in Spain, and everything was closed. So I bought poles in Sallent de Gállego on day one and they were worth every cent. Offloading energy into the arms on all those metres of descent really saved my legs.
+The one gear drama happened before the trail even started. The plan was to buy trekking poles at the Decathlon in Zaragoza the day before to avoid carrying them around during transportation. Except I arrived on August 15th, a Catholic holiday in Spain, and everything was closed. So I bought poles in Sallent de Gállego on day one and they were worth every cent. Offloading energy into the arms on all those metres of descent really saved my legs.
 
-Navigation: GPX files on [Komoot](https://www.komoot.com), downloaded offline, synced to my Garmin watch. That setup worked flawlessly. I drifted off track a few times but never had to properly turn around.
+For navigation is built routes on [Komoot](https://www.komoot.com), synced them to my Garmin watch and additionally download them on my phone. That setup worked flawlessly. I drifted off track a few times but never had to properly turn around.
 
 ## Day 1: the baguette
 
@@ -54,7 +54,7 @@ In Sallent de Gállego I hit the last proper supermarket before the end of the r
 <!-- markdownlint-disable-next-line MD001 -->
 #### Sallent de Gállego → Refugio de Respomuso → Collado de Tebarray → Baños de Panticosa · 25 km · 1,750 m up · 6:00 moving
 
-The signs out of Sallent said 3.5 hours to Refugio de Respomuso. I did it in 1.5, arriving early enough that the refugio hadn't even opened, so I sat down and fueled up with my snacks instead. Road engine, meet mountains.
+The signs out of Sallent said 3.5 hours to Refugio de Respomuso. I did it in 1.5, arriving early enough that the refugio hadn't even opened, so I sat down and fueled up with my snacks instead. Road engine meeting mountains.
 
 Then came the Collado de Tebarray, a high mountain pass and the steepest climb of the whole trip, the only one that turned into actual climbing. The descent on the other side was the most technical part of the route: an endless field of loose stones that took ages to get down.
 
@@ -67,18 +67,18 @@ Almost all the way down I met the only person on the entire trip who was as fast
 <!-- markdownlint-disable-next-line MD001 -->
 #### Baños de Panticosa → Collado de Brazato → San Nicolás de Bujaruelo · 21.2 km · 1,100 m up · 4:25 moving
 
-Leaving Baños de Panticosa I walked the first stretch with a local hiker who knew the name of every mountain peak around us. At some point we heard a deep growl echoing through the mountains — rockfall somewhere, he reckoned. We heard it, never saw it.
+Leaving Baños de Panticosa I walked the first stretch with a local hiker who knew the name of every mountain peak around us. At some point we heard a deep growl echoing through the mountains — rockfall somewhere, he reckoned. We heard it, but didn't see anything.
 
 After the Collado de Brazato came another annoying stone field, but then the day turned into a gift: six kilometres of perfectly runnable path down into the Ara valley to San Nicolás de Bujaruelo. I arrived at 12:30. The refugio's reception opened at 15:30. So I spent three hours sleeping by the river, which — entirely unplanned — turned out to be the perfect taper for what came next.
 
-{{< figure src="images/day3-ara-valley.jpeg" alt="The Ara valley down to Bujaruelo" caption="Six kilometres of runnable gift: the Ara valley down to Bujaruelo." >}}
+{{< figure src="images/day3-ara-valley.jpeg" alt="The Ara valley down to Bujaruelo" caption="Another stone field: the Ara valley down to Bujaruelo." >}}
 
 ## Day 4: the longest run of my life
 
 <!-- markdownlint-disable-next-line MD001 -->
 #### San Nicolás de Bujaruelo → Pico Taillón → Refugio de Góriz → Torla-Ordesa · 40 km · 2,100 m up · 8:40 moving
 
-Out of the refugio at 6 a.m., headlamp on. The fast hiker from day 2 had shown up in Bujaruelo the evening before and joined me for the morning climb. On the way up we spotted a group of wild boars (jabalíes in Spanish), which I'd never seen in the wild before. We split near the top and I never saw him again. Trail friendships have a short half-life.
+I went out of the refugio at 6 a.m., headlamp on. The fast hiker from day 2 had shown up in Bujaruelo the evening before and joined me for the morning climb. Surprisingly, he liked my route better than his own, so he changed his plans overnight. On the way up we spotted a group of wild boars (jabalíes in Spanish), which I'd never seen in the wild before. We split near the top and I never saw him again. Trail friendships have a short half-life.
 
 At 10:30 I stood on Pico Taillón at over 3,000 metres, my first 3,000er ever. The way up had a surreal moment: after two days of near-solitude, the ridge below the summit was crowded with French day tourists, thanks to a parking lot on the other side of the border.
 
