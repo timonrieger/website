@@ -38,3 +38,4 @@ description: 'My latest and most valuable reading.'
 - [_Lichess source code reading path_](https://read.readwise.io/read/01m8gyad7dvwb662p1mfyhjj7p) by read.readwise.io (Nov 28, 2026)
 - [_Developer update: 275% improved game compression_](https://lichess.org/@/lichess/blog/developer-update-275-improved-game-compression/Wqa7GiAA) by <https://lichess.org/@/Lichess> (Nov 28, 2026)
 - [_Orang-Utan-Post_](https://readwise.io/reader/document_raw_content/523566413) by Borneo Orangutan Survival (Nov 23, 2026)
+- [_Bergauf_](https://www.alpenverein.at/portal_wAssets/docs/service/bergauf/pdf_downloads/Bergauf_2026/Bergauf_4.26.pdf) by  (Nov 20, 2026)
