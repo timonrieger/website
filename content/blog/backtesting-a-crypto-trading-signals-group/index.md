@@ -5,7 +5,7 @@ tags: ['crypto', 'data-analysis']
 title: 'Backtesting a Crypto Trading Signals Group'
 ---
 
-If you're into finance-related content on YouTube, you've probably seen all these ads where someone is making 20k a month with their crypto signals and that you should definitely join their Telegram group too. Although 99.9% of these groups are definitely scams and don't work at all, I wanted to review how a select group has performed in the past. Note that this is not a public group, but a paid group that I will be backtesting. I got access to this group through my work colleague whose company has access to this group.
+If you're into finance-related content on YouTube, you've probably seen all these ads where someone is making 20k a month with their crypto signals and that you should definitely join their Telegram group too. Most of these groups don't hold up, but I wanted to review how a select group has performed in the past. Note that this is not a public group, but a paid one.
 
 >Disclaimer
 The script and analysis presented in this post have not been verified by external parties. The results of my analysis may be inaccurate, as there might be factors I did not consider in my calculations. There may also be a significant tracking error compared to the "index" (the signals). You should conduct your own research, and please note that this is not financial advice.
@@ -109,4 +109,4 @@ As seen above, this strategy appears to be profitable. Before fees and trading p
 
 I hope you found this study interesting! Please remain skeptical and do not rely on this study as errors may have occurred. However, it shows that not every Telegram Crypto Signals Group is ineffective.
 
-I would not recommend going with any of these groups. Either learn to trade yourself, just HODL Bitcoin like Michael Saylor does, or check out [Crypticorn](https://www.crypticorn.com/), a machine learning approach to crypto trading that I am heavily involved in.
+I would not recommend going with any of these groups. Either learn to trade yourself or just HODL Bitcoin like Michael Saylor does.
