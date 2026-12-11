@@ -32,8 +32,3 @@ description: 'My latest and most valuable reading.'
 - [_Has the Fed Improved U.S. Economic Performance?_](https://readwise.io/reader/document_raw_content/324447488) by Thomas L. Hogan (Jun 24, 2025)
 - [_101 Additional Advices_](https://kk.org/thetechnium/101-additional-advices/) by Kevin Kelly (May 19, 2024)
 - [_Reflecting on Life_](https://lucumr.pocoo.org/2024/12/26/reflecting-on-life/) by Armin Ronacher (Jan 09, 2026)
-
-## Latest Articles
-
-- [_Lichess source code reading path_](https://read.readwise.io/read/01m8gyad7dvwb662p1mfyhjj7p) by read.readwise.io (Nov 28, 2026)
-- [_Developer update: 275% improved game compression_](https://lichess.org/@/lichess/blog/developer-update-275-improved-game-compression/Wqa7GiAA) by <https://lichess.org/@/Lichess> (Nov 28, 2026)
