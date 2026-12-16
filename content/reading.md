@@ -32,3 +32,8 @@ description: 'My latest and most valuable reading.'
 - [_Has the Fed Improved U.S. Economic Performance?_](https://readwise.io/reader/document_raw_content/324447488) by Thomas L. Hogan (Jun 24, 2025)
 - [_101 Additional Advices_](https://kk.org/thetechnium/101-additional-advices/) by Kevin Kelly (May 19, 2024)
 - [_Reflecting on Life_](https://lucumr.pocoo.org/2024/12/26/reflecting-on-life/) by Armin Ronacher (Jan 09, 2026)
+
+## Latest Articles
+
+- [_Sexuelle Rezession bei Paaren: Wie Stress und Kinder die Lust bremsen_](https://www.20min.ch/story/sexuelle-rezession-bei-paaren-wie-stress-und-kinder-die-lust-bremsen-103683496) by 20min.ch (Dec 12, 2026)
+- [_Teure Bescherung: Tesla-SpaceX-Fusion zu Weihnachten?_](https://hkcm.com/insights/teure-bescherung-tesla-spacex-fusion-zu-weihnachten) by hkcm.com (Dec 04, 2026)
