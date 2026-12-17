@@ -36,4 +36,3 @@ description: 'My latest and most valuable reading.'
 ## Latest Articles
 
 - [_Sexuelle Rezession bei Paaren: Wie Stress und Kinder die Lust bremsen_](https://www.20min.ch/story/sexuelle-rezession-bei-paaren-wie-stress-und-kinder-die-lust-bremsen-103683496) by 20min.ch (Dec 12, 2026)
-- [_Teure Bescherung: Tesla-SpaceX-Fusion zu Weihnachten?_](https://hkcm.com/insights/teure-bescherung-tesla-spacex-fusion-zu-weihnachten) by hkcm.com (Dec 04, 2026)
