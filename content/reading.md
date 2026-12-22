@@ -35,4 +35,8 @@ description: 'My latest and most valuable reading.'
 
 ## Latest Articles
 
+- [_Alpine Connections: 82 peaks. 19 days._](https://www.kilianjornetfoundation.org/alpine-connections-82-peaks-19-days/) by Kilian Jornet Fundation (Dec 19, 2026)
+- [_Money Crime$ Nr. 7: Fälscherei in der Weihnachtsbäckerei_](https://hkcm.com/insights/money-crime-nr-7-falscherei-in-der-weihnachtsbackere) by hkcm.com (Dec 19, 2026)
 - [_Sexuelle Rezession bei Paaren: Wie Stress und Kinder die Lust bremsen_](https://www.20min.ch/story/sexuelle-rezession-bei-paaren-wie-stress-und-kinder-die-lust-bremsen-103683496) by 20min.ch (Dec 12, 2026)
+- [_Survival of the Awakest: Warum die Wall Street die Nachtruhe abschafft_](https://hkcm.com/insights/survival-of-the-awakest-warum-die-wall-street-die-nachtruhe-abschafft) by Autor, , Muriel Ayari (Dec 10, 2026)
+- [_Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium_](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) by Steve Goldsmith (Dec 10, 2026)
