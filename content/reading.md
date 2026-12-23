@@ -35,6 +35,7 @@ description: 'My latest and most valuable reading.'
 
 ## Latest Articles
 
+- [_Now Is The Golden Age Of Purpose_](https://www.lesswrong.com/posts/zryWamqgAFgTXxoCE/now-is-the-golden-age-of-purpose) by niplav (Dec 23, 2026)
 - [_Alpine Connections: 82 peaks. 19 days._](https://www.kilianjornetfoundation.org/alpine-connections-82-peaks-19-days/) by Kilian Jornet Fundation (Dec 19, 2026)
 - [_Money Crime$ Nr. 7: Fälscherei in der Weihnachtsbäckerei_](https://hkcm.com/insights/money-crime-nr-7-falscherei-in-der-weihnachtsbackere) by hkcm.com (Dec 19, 2026)
 - [_Sexuelle Rezession bei Paaren: Wie Stress und Kinder die Lust bremsen_](https://www.20min.ch/story/sexuelle-rezession-bei-paaren-wie-stress-und-kinder-die-lust-bremsen-103683496) by 20min.ch (Dec 12, 2026)
