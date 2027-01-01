@@ -31,7 +31,8 @@
     {
       "description": "Keep go pins in sync (mise, go.mod, vercel.json)",
       "matchDepNames": ["go"],
-      "groupName": "go"
+      "groupName": "go",
+      "rangeStrategy": "bump"
     },
     {
       "description": "Hugo is upgraded manually",
