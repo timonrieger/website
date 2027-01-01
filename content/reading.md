@@ -14,8 +14,8 @@ description: 'My latest and most valuable reading.'
 
 ## Latest Books
 
+- [_Also Sprach Zarathustra_](https://amazon.com/dp/B07D3VQH94) by Friedrich Nietzsche (Dec 20, 2026)
 - _The Book of Secrets_ by Osho (Nov 14, 2026)
-- [_Also Sprach Zarathustra_](https://amazon.com/dp/B07D3VQH94) by Friedrich Nietzsche (Nov 13, 2026)
 - _The Beginning of Infinity - Explanations That Transform the World_ by David Deutsch (Oct 23, 2026)
 - _Essays - Deutsche Ausgabe_ by Michel de Montaigne (Oct 20, 2026)
 - [_Essays - Deutsche Ausgabe_](https://amazon.com/dp/B00I2M81XG) by Michel de Montaigne (Oct 20, 2026)
@@ -35,6 +35,13 @@ description: 'My latest and most valuable reading.'
 
 ## Latest Articles
 
+- [_Self-Host Weekly (1 January 2027)_](https://selfh.st/weekly/2027-01-01/) by Ethan Sholly (Jan 01, 2027)
+- [_Regalos “gastro” con ADN valenciano_](https://valenciaplaza.com/guiahedonista/comer/regalos-gastro-con-adn-valenciano) by Marta Moreira (Jan 01, 2027)
+- [_Rückkehr nach Deutschland – das optimale Setup_](https://staatenlos.ch/geld-ins-ausland-schaffen/rueckkehr-nach-deutschland/) by Christoph Heuermann (Dec 31, 2026)
+- [_Die Flaggentheorie des Rindfleischs: Das ultimative Kompendium zu globalen Rassen, Terroir, Schlachtung, Reifung, Zubereitung und Systemgastronomie_](https://staatenlos.ch/investment/flaggentheorie-rindfleisch-rassen-laender-zubereitung/) by Christoph Heuermann (Dec 31, 2026)
+- [_Self-Host Weekly (26 December 2026)_](https://selfh.st/weekly/2026-12-26/) by Ethan Sholly (Dec 26, 2026)
 - [_Now Is The Golden Age Of Purpose_](https://www.lesswrong.com/posts/zryWamqgAFgTXxoCE/now-is-the-golden-age-of-purpose) by niplav (Dec 23, 2026)
 - [_Alpine Connections: 82 peaks. 19 days._](https://www.kilianjornetfoundation.org/alpine-connections-82-peaks-19-days/) by Kilian Jornet Fundation (Dec 19, 2026)
 - [_Money Crime$ Nr. 7: Fälscherei in der Weihnachtsbäckerei_](https://hkcm.com/insights/money-crime-nr-7-falscherei-in-der-weihnachtsbackere) by hkcm.com (Dec 19, 2026)
+- [_Self-Host Weekly (18 December 2026)_](https://selfh.st/weekly/2026-12-18/) by Ethan Sholly (Dec 18, 2026)
+- [_Sexuelle Rezession bei Paaren: Wie Stress und Kinder die Lust bremsen_](https://www.20min.ch/story/sexuelle-rezession-bei-paaren-wie-stress-und-kinder-die-lust-bremsen-103683496) by 20min.ch (Dec 12, 2026)
